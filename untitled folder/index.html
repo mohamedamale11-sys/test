@@ -1,0 +1,997 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.6">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; -webkit-text-stroke: #000000}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; -webkit-text-stroke: #000000; min-height: 14.0px}
+    span.s1 {font-kerning: none}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">&lt;!DOCTYPE html&gt;</span></p>
+<p class="p1"><span class="s1">&lt;html lang="en"&gt;</span></p>
+<p class="p1"><span class="s1">&lt;head&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta charset="UTF-8"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;title&gt;For Maria, Maryma &amp; Hooda&lt;/title&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;style&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&amp;family=Cinzel:wght@400;700&amp;family=Quicksand:wght@500;700&amp;display=swap');</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>body {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>overflow: hidden;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background-color: #2d1b2e;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Quicksand', sans-serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>user-select: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>-webkit-user-select: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>touch-action: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>cursor: pointer;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>#ui-layer {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>position: absolute;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>top: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>left: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>height: 100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>pointer-events: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>flex-direction: column;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>justify-content: space-between;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>z-index: 10;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>/* Start Screen */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>#start-screen {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>position: absolute;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>top: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>left: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>height: 100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: linear-gradient(135deg, rgba(60, 20, 40, 1), rgba(20, 10, 40, 1));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>flex-direction: column;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>align-items: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>justify-content: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>z-index: 100;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>pointer-events: auto;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: white;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-align: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transition: opacity 1.5s ease-in-out;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-sizing: border-box;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>h1 {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Great Vibes', cursive;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: clamp(3rem, 10vw, 6rem);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: linear-gradient(to right, #ffc3a0, #ffffff, #ffafbd);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>-webkit-background-clip: text;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>-webkit-text-fill-color: transparent;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-shadow: 0 0 30px rgba(255, 100, 150, 0.6);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>line-height: 1.2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>p {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Cinzel', serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: clamp(1rem, 4vw, 1.4rem);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #ffe3e3;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-top: 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>max-width: 600px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>line-height: 1.6;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>button {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-top: 30px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: linear-gradient(45deg, #ff9a9e, #fecfef);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 2px solid #fff;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 15px 50px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 50px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #553344;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.3rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Cinzel', serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: 700;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>cursor: pointer;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transition: transform 0.2s, box-shadow 0.2s;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>pointer-events: auto;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 5px 20px rgba(255, 154, 158, 0.5);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>button:hover {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transform: scale(1.05);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 10px 30px rgba(255, 154, 158, 0.8);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>/* HUD Layout */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>#hud-top {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-sizing: border-box;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>justify-content: space-between;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>align-items: flex-start;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.icon-btn {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: rgba(255, 255, 255, 0.9);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 3px solid #d4af37;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 65px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>height: 65px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 50%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>align-items: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>justify-content: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 2rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>cursor: pointer;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>pointer-events: auto;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transition: transform 0.2s;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.icon-btn:hover {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transform: scale(1.1);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>#gps-container {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 160px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>height: 160px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 5px solid #8b5a2b;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 50%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>overflow: hidden;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: #f0e6d2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>position: relative;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>pointer-events: auto;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>#gps-canvas {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>height: 100%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>/* Journal Modal */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>#journal-modal {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>position: absolute;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>top: 50%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>left: 50%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transform: translate(-50%, -50%) scale(0);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 90%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>max-width: 500px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>height: 70%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: #fffdf5;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 8px solid #d4af37;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>z-index: 60;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>flex-direction: column;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transition: transform 0.3s ease;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>pointer-events: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>#journal-modal.active {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transform: translate(-50%, -50%) scale(1);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>pointer-events: auto;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.journal-header {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: #d4af37;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: white;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Cinzel', serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.5rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-align: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.journal-content {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>flex: 1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>overflow-y: auto;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 20px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Quicksand', sans-serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #5d4037;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.journal-entry {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-bottom: 1px dashed #ccc;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 10px 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1.1rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>opacity: 0.5;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.journal-entry.found {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>opacity: 1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: bold;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #c0392b;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.close-journal {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: #eee;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: bold;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>cursor: pointer;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #333;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>/* Letter Modal */</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>#letter-modal {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>position: absolute;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>top: 50%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>left: 50%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transform: translate(-50%, -50%) scale(0.8);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>opacity: 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>width: 85%;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>max-width: 550px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: linear-gradient(to bottom, #fffdf5, #f2e6d9);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 40px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: 0 30px 80px rgba(0, 0, 0, 0.8), inset 0 0 50px rgba(212, 175, 55, 0.1);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>z-index: 50;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>pointer-events: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>flex-direction: column;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>align-items: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-align: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transition: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 4px double #d4af37;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border-radius: 12px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-sizing: border-box;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>#letter-modal.active {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transform: translate(-50%, -50%) scale(1);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>opacity: 1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>pointer-events: auto;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.wax-seal {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 5rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #c0392b;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>filter: drop-shadow(0 4px 4px rgba(0, 0, 0, 0.2));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 15px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.letter-header {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Great Vibes', cursive;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 2rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #d4af37;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.letter-content {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Cinzel', serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: bold;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: clamp(1.3rem, 4vw, 1.8rem);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #2c2c2c;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>line-height: 1.6;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-bottom: 30px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>min-height: 80px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>display: flex;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>align-items: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>justify-content: center;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.close-btn {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: transparent;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>border: 2px solid #d4af37;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: #8b5a2b;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>padding: 12px 40px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-family: 'Quicksand', sans-serif;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-weight: bold;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>text-transform: uppercase;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>letter-spacing: 1px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>cursor: pointer;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>transition: 0.2s;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>margin-top: 10px;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>box-shadow: none;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>font-size: 1rem;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>.close-btn:hover {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>background: #d4af37;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>color: white;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/style&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/head&gt;</span></p>
+<p class="p1"><span class="s1">&lt;body&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div id="start-screen"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;h1&gt;Maria, Maryma, Hooda&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;p&gt;Three beautiful names for the one I love.&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">           </span>Collect the &lt;b&gt;10 Love Letters&lt;/b&gt; I've hidden.&lt;br&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">           </span>Use the &lt;b&gt;Map&lt;/b&gt; to guide you to the Castle.&lt;/p&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;button id="start-btn"&gt;Start Our Story&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;div id="ui-layer"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div id="hud-top"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="left-controls"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;button class="icon-btn" onclick="toggleJournal()"&gt;📖&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div id="gps-container"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>&lt;canvas id="gps-canvas"&gt;&lt;/canvas&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div id="journal-modal"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="journal-header"&gt;Letters for You&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="journal-content" id="journal-list"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button class="close-journal" onclick="toggleJournal()"&gt;Close Book&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;div id="letter-modal"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="wax-seal"&gt;💌&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="letter-header" id="modal-header"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;div class="letter-content" id="modal-text"&gt;&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>&lt;button class="close-btn" onclick="closeModal()"&gt;Keep Exploring&lt;/button&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>&lt;/div&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script type="importmap"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>{</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>"imports": {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>"three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>"three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;script type="module"&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>import * as THREE from 'three';</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// --- NAMES ---</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const NAMES = ["Maria", "Maryma", "Hooda"];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// --- MESSAGES ---</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const MESSAGES = [</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>"Waxaan jeclahay naxariistada, siiba caruurta yaryarka ah, familkaada, waxay kamid yihiin waxa yaabaha isoo jiitay.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>"Markaan arko adigoo dhoollacaddeynaya, culeyska i saaran oo dhan wuu baaba'aa. Farxaddaadu waxay ii tahay daawo.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>"Waxaad igu dhiirigelisaa inaan noqdo nin ka fiican shalay.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>"You are so strong, smart, and capable.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>"Quruxdaada waa mid muuqata, laakiin waxa dhabta ah ee aan ku jeclaaday waa caqligaaga.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>"Markaan ka fekero 10-ka sano ee soo socota, sawirka kaliya ee ii soo baxa waa aniga iyo adiga.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>"Marka aan stress dareemo, ama aan daalanahay, codkaaga iyo la joogitaankaaga ayaa i siiya xasilooni.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>"Aad ayaad u qurux badantahay, laakiin sidaad u fikirto iyo sidaad u maareyso nolosha ayaa i tustay inaad tahay boqorad dhab ah.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>"Waan ogahay inaan mararka qaar madax-adayg leeyahay, laakiin dulqaadkaaga iyo sidaad iigu saburto ayaa i tusa jaceyl dhab ah.",</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>"Ma ahan oo keliya inaad tahay jaceylkeyga, laakiin waxaad tahay saaxiibkeyga koowaad (My best friend)."</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const WORLD_SIZE = 600;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const COLORS = {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>skyTop: 0xffdde1, skyBottom: 0xee9ca7,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>skyNight: 0x050515,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>ground: 0x6a8d55, water: 0x5dade2,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>wood: 0x5d4037,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>castle: 0xfff0f5, castleRoof: 0xff69b4,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>gold: 0xffd700,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>sakura1: 0xffb7b2, sakura2: 0xff9a9e</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>};</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let camera, scene, renderer;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let playerGroup, horseBodyMesh;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let horseLegs = [];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let raycaster = new THREE.Raycaster();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let pointer = new THREE.Vector2();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let particles = [], dustParticles = [], finaleParticles = [];</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Movement</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let targetPosition = new THREE.Vector3();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let isMoving = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const SPEED = 24;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let animationTime = 0;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Game State</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let letters = [];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let collectedCount = 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let isGameActive = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let isPaused = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let isFinale = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>let finaleTime = 0;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// Map &amp; Journal</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const gpsCanvas = document.getElementById('gps-canvas');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const gpsCtx = gpsCanvas.getContext('2d');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const journalList = document.getElementById('journal-list');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const journalModal = document.getElementById('journal-modal');</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>// DOM</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const modal = document.getElementById('letter-modal');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const modalText = document.getElementById('modal-text');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const modalHeader = document.getElementById('modal-header');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const startBtn = document.getElementById('start-btn');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>const startScreen = document.getElementById('start-screen');</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>init();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>animate();</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function init() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>scene = new THREE.Scene();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>scene.background = new THREE.Color(0xffc3a0);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>scene.fog = new THREE.FogExp2(0xffc3a0, 0.0035);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>camera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.1, 1000);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>camera.position.set(0, 35, 45);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>camera.lookAt(0, 0, 0);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const ambientLight = new THREE.AmbientLight(0xffeebb, 0.8);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>scene.add(ambientLight);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const dirLight = new THREE.DirectionalLight(0xfff0dd, 1.2);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>dirLight.position.set(-80, 150, -80);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>dirLight.castShadow = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>dirLight.shadow.bias = -0.0005; // Fix shadow artifacts</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>dirLight.shadow.mapSize.width = 2048;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>dirLight.shadow.mapSize.height = 2048;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const d = 200;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>dirLight.shadow.camera.left = -d; dirLight.shadow.camera.right = d;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>dirLight.shadow.camera.top = d; dirLight.shadow.camera.bottom = -d;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>scene.add(dirLight);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>createTerrain();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>createRiver();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>createBridges();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>createCastle();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>createFlora();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>createFauna();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>createNPCs();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>createLetters();</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>playerGroup = createPrincessAndHorse();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>scene.add(playerGroup);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>targetPosition.copy(playerGroup.position);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance" });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>renderer.setSize(window.innerWidth, window.innerHeight);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>renderer.shadowMap.enabled = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>renderer.shadowMap.type = THREE.PCFSoftShadowMap;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.body.appendChild(renderer.domElement);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>window.addEventListener('resize', onWindowResize);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.addEventListener('pointerdown', onPointerDown);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>startBtn.addEventListener('click', () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>startScreen.style.opacity = 0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>setTimeout(() =&gt; startScreen.style.display = 'none', 1000);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>isGameActive = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>updateJournalUI();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>window.closeModal = () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>modal.classList.remove('active');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>isPaused = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>updateJournalUI();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (collectedCount === 10) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>modalHeader.innerText = "My Love";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>modalText.innerHTML = "We have all the letters!&lt;br&gt;Let's go to the Castle!";</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>modal.classList.add('active');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>setTimeout(() =&gt; modal.classList.remove('active'), 3000);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>window.toggleJournal = () =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>journalModal.classList.toggle('active');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>isPaused = journalModal.classList.contains('active');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>};</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function updateJournalUI() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>journalList.innerHTML = '';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>MESSAGES.forEach((msg, index) =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const div = document.createElement('div');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>div.className = 'journal-entry';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (index &lt; collectedCount) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>div.className += ' found';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>const name = NAMES[index % 3];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>div.innerText = `To ${name}: ${msg.substring(0, 40)}...`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>div.innerText = `Letter #${index + 1} ???`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>journalList.appendChild(div);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function getTerrainHeight(x, z) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const distCastle = Math.sqrt(x * x + (z + 180) ** 2);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (distCastle &lt; 70) return 20 * (1 - distCastle / 70);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const bridges = [-80, 0, 80];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>for (let bx of bridges) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (Math.abs(x - bx) &lt; 8 &amp;&amp; Math.abs(z) &lt; 22) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>const h = 6 * (1 - Math.pow(z / 22, 2));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>return Math.max(0.5, h + 0.5);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (Math.abs(z) &lt; 18) return -2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (Math.abs(z) &lt; 24) return (Math.abs(z) - 18) * 0.5;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>let y = Math.sin(x * 0.015) * Math.cos(z * 0.015) * 3;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>y += Math.sin(x * 0.05) * 0.5;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>return Math.max(0, y);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function createTerrain() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const geo = new THREE.PlaneGeometry(WORLD_SIZE, WORLD_SIZE, 128, 128);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>geo.rotateX(-Math.PI / 2);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const pos = geo.attributes.position;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>for (let i = 0; i &lt; pos.count; i++) pos.setY(i, getTerrainHeight(pos.getX(i), pos.getZ(i)));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>geo.computeVertexNormals();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const mat = new THREE.MeshStandardMaterial({ color: COLORS.ground, roughness: 0.9, flatShading: true });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const mesh = new THREE.Mesh(geo, mat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>mesh.receiveShadow = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>mesh.name = 'ground'; // IMPT: Naming for raycaster</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>scene.add(mesh);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function createRiver() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const geo = new THREE.PlaneGeometry(WORLD_SIZE, 36);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>geo.rotateX(-Math.PI / 2);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const mat = new THREE.MeshStandardMaterial({ color: COLORS.water, roughness: 0.1, metalness: 0.2, transparent: true, opacity: 0.8 });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const mesh = new THREE.Mesh(geo, mat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>mesh.position.y = 0.2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>scene.add(mesh);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function createBridges() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const bridgeLocs = [-80, 0, 80];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const woodMat = new THREE.MeshStandardMaterial({ color: 0x8B4513 });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const stoneMat = new THREE.MeshStandardMaterial({ color: 0x7f8c8d });</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>bridgeLocs.forEach(x =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const group = new THREE.Group();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const arch = new THREE.Mesh(new THREE.CylinderGeometry(5, 5, 6, 32, 1, true, 0, Math.PI), woodMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>arch.scale.set(1, 7.5, 4.8); arch.rotation.set(Math.PI / 2, 0, Math.PI / 2);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>group.add(arch);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const pillar = new THREE.Mesh(new THREE.BoxGeometry(2, 10, 2), stoneMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const p1 = pillar.clone(); p1.position.set(0, -4, 18);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const p2 = pillar.clone(); p2.position.set(0, -4, -18);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>group.add(p1, p2);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const plankGeo = new THREE.BoxGeometry(5, 0.2, 1.5);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>for (let i = 0; i &lt; 20; i++) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>const t = (i / 19) * 2 - 1; const z = t * 22; const y = 6 * (1 - t * t) + 0.5;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>const p = new THREE.Mesh(plankGeo, woodMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>p.position.set(0, y, z); p.rotation.x = -t * 0.9; p.castShadow = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>group.add(p);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>group.position.set(x, 0, 0); scene.add(group);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function createCastle() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const group = new THREE.Group();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const wallMat = new THREE.MeshStandardMaterial({ color: COLORS.castle });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const roofMat = new THREE.MeshStandardMaterial({ color: COLORS.castleRoof });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const keep = new THREE.Mesh(new THREE.BoxGeometry(20, 30, 20), wallMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>keep.position.y = 15; keep.castShadow = true; group.add(keep);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const towerGeo = new THREE.CylinderGeometry(4, 4, 35, 16);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const roofGeo = new THREE.ConeGeometry(5, 12, 16);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>[{ x: 12, z: 12 }, { x: -12, z: 12 }, { x: 12, z: -12 }, { x: -12, z: -12 }].forEach(p =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const t = new THREE.Mesh(towerGeo, wallMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>t.position.set(p.x, 17.5, p.z); t.castShadow = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const r = new THREE.Mesh(roofGeo, roofMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>r.position.set(p.x, 41, p.z); group.add(t, r);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const gate = new THREE.Mesh(new THREE.BoxGeometry(8, 15, 4), new THREE.MeshStandardMaterial({ color: 0x3e2723 }));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>gate.position.set(0, 7.5, 12); group.add(gate);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.1, 5), new THREE.MeshBasicMaterial({ color: 0x888888 }));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>pole.position.set(0, 32, 0);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const flag = new THREE.Mesh(new THREE.BoxGeometry(3, 2, 0.1), new THREE.MeshBasicMaterial({ color: 0xff0055 }));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>flag.position.set(1.5, 34, 0);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>group.add(pole, flag);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>group.position.set(0, 20, -180);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>scene.add(group);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function createPrincessAndHorse() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const group = new THREE.Group();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const whiteMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.4 });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const darkMat = new THREE.MeshStandardMaterial({ color: 0x333333 });</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// --- HORSE ---</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const bodyGeo = new THREE.SphereGeometry(1.2, 16, 16); bodyGeo.scale(1, 0.8, 1.8);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>horseBodyMesh = new THREE.Mesh(bodyGeo, whiteMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>horseBodyMesh.position.y = 2.5; horseBodyMesh.castShadow = true; group.add(horseBodyMesh);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const neck = new THREE.Mesh(new THREE.CylinderGeometry(0.4, 0.6, 1.8, 8), whiteMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>neck.position.set(0, 3.5, 1.2); neck.rotation.x = -Math.PI / 6; neck.castShadow = true; group.add(neck);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const head = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.6, 1.0), whiteMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>head.position.set(0, 4.5, 1.8); head.rotation.x = Math.PI / 12; head.castShadow = true; group.add(head);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const mane = new THREE.Mesh(new THREE.BoxGeometry(0.15, 1.5, 0.4), new THREE.MeshStandardMaterial({ color: 0xff9a9e }));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>mane.position.set(0, 3.8, 0.9); mane.rotation.x = -Math.PI / 6; group.add(mane);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const tail = new THREE.Mesh(new THREE.ConeGeometry(0.3, 1.5, 8), new THREE.MeshStandardMaterial({ color: 0xff9a9e }));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>tail.position.set(0, 2.5, -1.6); tail.rotation.x = -Math.PI / 4; group.add(tail);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>[{ x: 0.6, z: 1.0 }, { x: -0.6, z: 1.0 }, { x: 0.6, z: -1.0 }, { x: -0.6, z: -1.0 }].forEach(pos =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const legG = new THREE.Group(); legG.position.set(pos.x, 2.2, pos.z);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const upper = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 0.2, 1.2), whiteMat); upper.position.y = -0.6; legG.add(upper);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const kneeG = new THREE.Group(); kneeG.position.y = -1.2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const lower = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.15, 1.2), whiteMat); lower.position.y = -0.6; kneeG.add(lower);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const hoof = new THREE.Mesh(new THREE.CylinderGeometry(0.15, 0.2, 0.3), darkMat); hoof.position.y = -1.3; kneeG.add(hoof);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>legG.add(kneeG); group.add(legG);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>horseLegs.push({ group: legG, knee: kneeG });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// --- PRINCESS RIDER (Anime Style) ---</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const skinMat = new THREE.MeshStandardMaterial({ color: 0xffe0bd });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const dressMat = new THREE.MeshStandardMaterial({ color: 0xff007f, side: THREE.DoubleSide, roughness: 0.3 });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const hairMat = new THREE.MeshStandardMaterial({ color: 0x5e3a28 });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const goldMat = new THREE.MeshStandardMaterial({ color: COLORS.gold, metalness: 0.8 });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const eyeMat = new THREE.MeshBasicMaterial({ color: 0x000000 });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const blushMat = new THREE.MeshBasicMaterial({ color: 0xffa0a0, transparent: true, opacity: 0.6 });</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Dress: Bell Shape</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const skirt = new THREE.Mesh(new THREE.CylinderGeometry(0.3, 1.2, 1.5, 16, 1, true), dressMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>skirt.position.set(0, 3.3, 0); group.add(skirt);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const sash = new THREE.Mesh(new THREE.TorusGeometry(0.35, 0.05, 8, 16), goldMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>sash.position.set(0, 4.0, 0); sash.rotation.x = Math.PI / 2; group.add(sash);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Torso</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const torso = new THREE.Mesh(new THREE.CylinderGeometry(0.25, 0.3, 0.7), dressMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>torso.position.set(0, 4.2, 0); group.add(torso);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Head</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const rHead = new THREE.Mesh(new THREE.SphereGeometry(0.35, 24, 24), skinMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>rHead.position.set(0, 4.75, 0); group.add(rHead);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Cute Face</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const eyeL = new THREE.Mesh(new THREE.SphereGeometry(0.04), eyeMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>eyeL.position.set(0.12, 4.8, 0.3); group.add(eyeL);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const eyeR = new THREE.Mesh(new THREE.SphereGeometry(0.04), eyeMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>eyeR.position.set(-0.12, 4.8, 0.3); group.add(eyeR);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const blushL = new THREE.Mesh(new THREE.SphereGeometry(0.05), blushMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>blushL.position.set(0.18, 4.7, 0.28); blushL.scale.z = 0.5; group.add(blushL);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const blushR = new THREE.Mesh(new THREE.SphereGeometry(0.05), blushMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>blushR.position.set(-0.18, 4.7, 0.28); blushR.scale.z = 0.5; group.add(blushR);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Crown</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const crown = new THREE.Mesh(new THREE.CylinderGeometry(0.2, 0.15, 0.15, 6), goldMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>crown.position.set(0, 5.05, 0); group.add(crown);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Hair</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const hairBack = new THREE.Mesh(new THREE.SphereGeometry(0.38, 16, 16, 0, Math.PI * 2, 0, Math.PI / 2), hairMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>hairBack.position.set(0, 4.8, -0.05); group.add(hairBack);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const hairPonytail = new THREE.Mesh(new THREE.ConeGeometry(0.15, 0.8, 8), hairMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>hairPonytail.position.set(0, 4.5, -0.4); hairPonytail.rotation.x = -0.5; group.add(hairPonytail);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Arms</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const armGeo = new THREE.CylinderGeometry(0.08, 0.08, 0.8);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const armL = new THREE.Mesh(armGeo, skinMat); armL.position.set(0.35, 4.4, 0.2); armL.rotation.set(0.5, 0, -0.5); group.add(armL);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const armR = new THREE.Mesh(armGeo, skinMat); armR.position.set(-0.35, 4.4, 0.2); armR.rotation.set(0.5, 0, 0.5); group.add(armR);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>group.position.y = getTerrainHeight(0, 0);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>return group;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function createFlora() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const leafColors = [COLORS.sakura1, COLORS.sakura2, 0xffffff];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>for (let i = 0; i &lt; 180; i++) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const x = (Math.random() - 0.5) * WORLD_SIZE;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const z = (Math.random() - 0.5) * WORLD_SIZE;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (Math.abs(z) &lt; 30) continue;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (Math.sqrt(x * x + (z + 180) ** 2) &lt; 80) continue;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const s = 1 + Math.random();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const group = new THREE.Group();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const trunk = new THREE.Mesh(new THREE.CylinderGeometry(0.2 * s, 0.4 * s, 3 * s, 5), new THREE.MeshStandardMaterial({ color: COLORS.wood }));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>trunk.position.y = 1.5 * s; group.add(trunk);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const leaves = new THREE.Mesh(new THREE.DodecahedronGeometry(1.5 * s), new THREE.MeshStandardMaterial({ color: leafColors[i % 3] }));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>leaves.position.y = 3.5 * s; group.add(leaves);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>group.position.set(x, getTerrainHeight(x, z), z);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>scene.add(group);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const pGeo = new THREE.PlaneGeometry(0.2, 0.2);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const pMat = new THREE.MeshBasicMaterial({ color: 0xffb7b2, side: THREE.DoubleSide });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>for (let i = 0; i &lt; 350; i++) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const p = new THREE.Mesh(pGeo, pMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>p.position.set((Math.random() - 0.5) * 200, 5 + Math.random() * 15, (Math.random() - 0.5) * 200);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>p.userData = { vel: new THREE.Vector3((Math.random() - 0.5) * 0.1, -0.03 - Math.random() * 0.02, (Math.random() - 0.5) * 0.1) };</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>scene.add(p);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>particles.push(p);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function createFauna() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Swans</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const swanGeo = new THREE.Group();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const sBody = new THREE.Mesh(new THREE.SphereGeometry(0.5), new THREE.MeshStandardMaterial({ color: 0xffffff }));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const sNeck = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.1, 0.8), new THREE.MeshStandardMaterial({ color: 0xffffff }));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>sNeck.position.set(0.4, 0.4, 0);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>swanGeo.add(sBody, sNeck);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>for (let i = 0; i &lt; 6; i++) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const s = swanGeo.clone();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>s.position.set((Math.random() - 0.5) * 300, 0, (Math.random() - 0.5) * 20);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>scene.add(s);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>letters.push({ type: 'swan', mesh: s, baseZ: s.position.z, speed: 0.01 + Math.random() * 0.01, timeOff: Math.random() * 100 });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Deer</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const deerGeo = new THREE.Group();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const dBody = new THREE.Mesh(new THREE.BoxGeometry(0.8, 0.8, 1.4), new THREE.MeshStandardMaterial({ color: 0x8B4513 }));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>dBody.position.y = 1.2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const dNeck = new THREE.Mesh(new THREE.BoxGeometry(0.3, 0.8, 0.3), new THREE.MeshStandardMaterial({ color: 0x8B4513 }));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>dNeck.position.set(0, 1.8, 0.8);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>deerGeo.add(dBody, dNeck);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>for (let i = 0; i &lt; 8; i++) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const d = deerGeo.clone();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>let x = (Math.random() - 0.5) * 400, z = (Math.random() - 0.5) * 400;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (Math.abs(z) &lt; 30) z += 50;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>d.position.set(x, getTerrainHeight(x, z), z);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>d.lookAt(0, d.position.y, 0);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>scene.add(d);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>letters.push({ type: 'deer', mesh: d, timeOff: Math.random() * 10 });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function createNPCs() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const npcGeo = new THREE.Group();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const body = new THREE.Mesh(new THREE.CapsuleGeometry(0.4, 1, 4, 8), new THREE.MeshStandardMaterial({ color: 0x3498db }));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>body.position.y = 0.9;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const head = new THREE.Mesh(new THREE.SphereGeometry(0.35), new THREE.MeshStandardMaterial({ color: 0xffccaa }));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>head.position.y = 1.8;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>npcGeo.add(body, head);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>for (let i = 0; i &lt; 5; i++) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const npc = npcGeo.clone();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>let x = (Math.random() - 0.5) * 60, z = -180 + (Math.random() - 0.5) * 60;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>npc.position.set(x, getTerrainHeight(x, z), z);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>scene.add(npc);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>letters.push({ type: 'npc', mesh: npc, origin: new THREE.Vector3(x, 0, z), timeOff: Math.random() * 100 });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function createLetters() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const envGeo = new THREE.BoxGeometry(1.5, 1.0, 0.15); // Big envelope</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const envMat = new THREE.MeshStandardMaterial({ color: 0xfff8e7, roughness: 0.2 });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const sealMat = new THREE.MeshStandardMaterial({ color: 0xc0392b });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const sealGeo = new THREE.CircleGeometry(0.25, 16);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Gold rim</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const rimGeo = new THREE.BoxGeometry(1.55, 1.05, 0.1);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const rimMat = new THREE.MeshStandardMaterial({ color: COLORS.gold, metalness: 0.8 });</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const sparkleGeo = new THREE.OctahedronGeometry(0.3);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const sparkleMat = new THREE.MeshBasicMaterial({ color: 0xffff00 });</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>for (let i = 0; i &lt; 10; i++) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const group = new THREE.Group();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const env = new THREE.Mesh(envGeo, envMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const seal = new THREE.Mesh(sealGeo, sealMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const rim = new THREE.Mesh(rimGeo, rimMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>seal.position.z = 0.08;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>env.add(seal);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>group.add(rim);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>group.add(env);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const s = new THREE.Mesh(sparkleGeo, sparkleMat);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>s.position.y = 2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>group.add(s);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>let x, z;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>let safe = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>while (!safe) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>x = (Math.random() - 0.5) * (WORLD_SIZE - 100);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>z = (Math.random() - 0.5) * (WORLD_SIZE - 100);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>if (Math.sqrt(x * x + z * z) &gt; 60) safe = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const y = getTerrainHeight(x, z) + 2.0;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>group.position.set(x, y, z);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>scene.add(group);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>letters.push({</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>type: 'letter',</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>mesh: group,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>id: i,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>message: MESSAGES[i],</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>collected: false,</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>baseY: y</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function drawMap() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const size = 300;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>gpsCanvas.width = size; gpsCanvas.height = size;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const ctx = gpsCtx;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>ctx.fillStyle = '#e6d2b5'; ctx.fillRect(0, 0, size, size);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const toMap = (val) =&gt; (val + WORLD_SIZE / 2) * (size / WORLD_SIZE);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// River</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>ctx.fillStyle = '#85c1e9'; ctx.fillRect(0, size / 2 - 10, size, 20);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Castle</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const cx = toMap(0), cz = toMap(-180);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>ctx.fillStyle = '#d7bde2'; ctx.beginPath(); ctx.arc(cx, cz, 20, 0, Math.PI * 2); ctx.fill();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>ctx.font = "20px Serif"; ctx.fillStyle = "#fff"; ctx.fillText("🏰", cx - 10, cz + 5);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Letters</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>letters.forEach(l =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (l.type === 'letter' &amp;&amp; !l.collected) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>const lx = toMap(l.mesh.position.x); const lz = toMap(l.mesh.position.z);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>ctx.font = "20px Arial"; ctx.fillStyle = "red"; ctx.fillText("❤️", lx - 10, lz + 8);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Player</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const px = toMap(playerGroup.position.x); const pz = toMap(playerGroup.position.z);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>ctx.save(); ctx.translate(px, pz); ctx.rotate(-playerGroup.rotation.y);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>ctx.beginPath(); ctx.moveTo(0, -10); ctx.lineTo(-6, 8); ctx.lineTo(6, 8); ctx.closePath();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>ctx.fillStyle = '#c0392b'; ctx.fill(); ctx.restore();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function onPointerDown(event) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (!isGameActive || isPaused || isFinale) return;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>pointer.x = (event.clientX / window.innerWidth) * 2 - 1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>pointer.y = -(event.clientY / window.innerHeight) * 2 + 1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>raycaster.setFromCamera(pointer, camera);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Robust way to find the ground</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const terrain = scene.getObjectByName('ground');</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (terrain) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const intersects = raycaster.intersectObject(terrain);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (intersects.length &gt; 0) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>const pt = intersects[0].point;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>targetPosition.set(pt.x, 0, pt.z);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>isMoving = true;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>const ring = new THREE.Mesh(new THREE.RingGeometry(0.5, 0.6, 16), new THREE.MeshBasicMaterial({ color: 0xffffff, side: THREE.DoubleSide }));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>ring.position.set(pt.x, pt.y + 0.5, pt.z); ring.rotation.x = -Math.PI / 2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>scene.add(ring);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>setTimeout(() =&gt; scene.remove(ring), 500);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function triggerFinaleSequence() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>isFinale = true; isMoving = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Stop player</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const overlay = document.createElement('div');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>overlay.style.position = 'absolute'; overlay.style.top = '0'; overlay.style.left = '0';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>overlay.style.width = '100%'; overlay.style.height = '100%';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>overlay.style.display = 'flex'; overlay.style.flexDirection = 'column';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>overlay.style.alignItems = 'center'; overlay.style.justifyContent = 'center';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>overlay.style.pointerEvents = 'none';</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>overlay.innerHTML = `&lt;h1 style="font-size:5rem; color:white; text-shadow:0 0 30px #ff69b4;"&gt;I Love You ❤️&lt;/h1&gt;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                                 </span>&lt;h2 style="font-size:2rem; color:#ffdde1; font-family:Cinzel;"&gt;Maria • Maryma • Hooda&lt;/h2&gt;`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>document.body.appendChild(overlay);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>// Lanterns</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>for (let i = 0; i &lt; 50; i++) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const l = new THREE.Mesh(new THREE.BoxGeometry(0.8, 1.2, 0.8), new THREE.MeshBasicMaterial({ color: 0xffa500 }));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>l.position.set((Math.random() - 0.5) * 100, 10, -180 + (Math.random() - 0.5) * 100);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>scene.add(l); finaleParticles.push(l);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function animate() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>requestAnimationFrame(animate);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>const time = performance.now() * 0.001;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (isFinale) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>finaleTime += 0.005;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>// Orbit Camera</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>camera.position.x = Math.sin(finaleTime) * 100;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>camera.position.z = -180 + Math.cos(finaleTime) * 100;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>camera.lookAt(0, 20, -180); // Look at castle center</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>// Night Transition</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>scene.background.lerp(new THREE.Color(COLORS.skyNight), 0.01);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>scene.fog.color.lerp(new THREE.Color(COLORS.skyNight), 0.01);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>finaleParticles.forEach(p =&gt; { p.position.y += 0.1; p.rotation.y += 0.02; });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>renderer.render(scene, camera);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>return;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>if (isGameActive &amp;&amp; !isPaused) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>// Check Finale</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (collectedCount === 10) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>const distToCastle = playerGroup.position.distanceTo(new THREE.Vector3(0, playerGroup.position.y, -180));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>if (distToCastle &lt; 50) triggerFinaleSequence();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>if (isMoving) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>const dx = targetPosition.x - playerGroup.position.x;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>const dz = targetPosition.z - playerGroup.position.z;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>const dist = Math.sqrt(dx * dx + dz * dz);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>if (dist &gt; 0.5) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>const targetAngle = Math.atan2(dx, dz);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>const targetQ = new THREE.Quaternion().setFromAxisAngle(new THREE.Vector3(0, 1, 0), targetAngle);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>playerGroup.quaternion.slerp(targetQ, 0.1);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>const moveDist = SPEED * 0.016;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>const dir = new THREE.Vector3(dx, 0, dz).normalize();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>playerGroup.position.add(dir.multiplyScalar(moveDist));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>playerGroup.position.y = getTerrainHeight(playerGroup.position.x, playerGroup.position.z);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>animationTime += 0.2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>// Horse animation (simple bob)</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>horseBodyMesh.position.y = 2.5 + Math.sin(animationTime * 2) * 0.1;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>const legSpeed = 1.5;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>horseLegs[0].group.rotation.x = Math.sin(animationTime * legSpeed);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>horseLegs[1].group.rotation.x = Math.sin(animationTime * legSpeed + Math.PI);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>horseLegs[2].group.rotation.x = Math.sin(animationTime * legSpeed + Math.PI);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>horseLegs[3].group.rotation.x = Math.sin(animationTime * legSpeed);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>if (Math.random() &gt; 0.85) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>const d = new THREE.Mesh(new THREE.PlaneGeometry(0.4, 0.4), new THREE.MeshBasicMaterial({ color: 0xdddddd, transparent: true, opacity: 0.5 }));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>d.position.copy(playerGroup.position); d.position.y += 0.2; d.rotation.x = -Math.PI / 2;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>scene.add(d); dustParticles.push({ mesh: d, life: 1 });</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>} else {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>isMoving = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>horseLegs.forEach(l =&gt; l.group.rotation.x = 0);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>for (let i = dustParticles.length - 1; i &gt;= 0; i--) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>const p = dustParticles[i]; p.life -= 0.03;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>p.mesh.scale.multiplyScalar(1.05); p.mesh.material.opacity = p.life;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>if (p.life &lt;= 0) { scene.remove(p.mesh); dustParticles.splice(i, 1); }</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const offset = new THREE.Vector3(0, 20, 30); // Tighter cam</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>const targetCam = playerGroup.position.clone().add(offset);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>camera.position.lerp(targetCam, 0.08);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>camera.lookAt(playerGroup.position.x, playerGroup.position.y + 2, playerGroup.position.z);</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>letters.forEach(l =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>if (l.type === 'letter' &amp;&amp; !l.collected) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>l.mesh.rotation.y += 0.02;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>l.mesh.position.y = l.baseY + Math.sin(time * 2) * 0.3;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>if (playerGroup.position.distanceTo(l.mesh.position) &lt; 5) {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>l.collected = true; l.mesh.visible = false;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>collectedCount++; isPaused = true;</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>// Dynamic Name</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>const name = NAMES[(collectedCount - 1) % 3];</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>modalHeader.innerText = `Dearest ${name}`;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>modalText.innerText = l.message;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>modal.classList.add('active');</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                            </span>updateJournalUI();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>else if (l.type === 'swan') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>l.mesh.position.x += Math.sin(time + l.timeOff) * 0.01;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>l.mesh.rotation.y = Math.sin(time + l.timeOff) * 0.1;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>else if (l.type === 'npc') {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>l.mesh.position.x = l.origin.x + Math.sin(time * 0.5 + l.timeOff) * 5;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>l.mesh.position.z = l.origin.z + Math.cos(time * 0.5 + l.timeOff) * 5;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                        </span>l.mesh.lookAt(l.mesh.position.x + Math.cos(time * 0.5 + l.timeOff), l.mesh.position.y, l.mesh.position.z - Math.sin(time * 0.5 + l.timeOff));</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>});</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>particles.forEach(p =&gt; {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>p.position.add(p.userData.vel); p.rotation.x += 0.01;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                    </span>if (p.position.y &lt; 0) p.position.y = 15;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">                </span>});</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>drawMap();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>renderer.render(scene, camera);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p2"><span class="s1"></span><br></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>function onWindowResize() {</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>camera.aspect = window.innerWidth / window.innerHeight;</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>camera.updateProjectionMatrix();</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">            </span>renderer.setSize(window.innerWidth, window.innerHeight);</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">        </span>}</span></p>
+<p class="p1"><span class="s1"><span class="Apple-converted-space">    </span>&lt;/script&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/body&gt;</span></p>
+<p class="p1"><span class="s1">&lt;/html&gt;</span></p>
+</body>
+</html>
